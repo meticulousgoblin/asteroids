@@ -11,9 +11,10 @@
 
 ## **Installation & Running the Game**
 
-### **Linux Instructions**
+### **Installation Instructions**
 
-```bash
+For Linux Users:
+
 sudo apt update
 sudo apt install uv
 sudo apt install pygame
@@ -21,7 +22,7 @@ git clone https://github.com/meticulousgoblin/asteroids
 cd asteroids
 uv run main.py
 
-### **Windows Instructions**
+For Windows Users:
 
 sudo apt update
 sudo apt install uv
