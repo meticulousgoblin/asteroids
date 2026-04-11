@@ -33,4 +33,3 @@ git clone https://github.com/meticulousgoblin/asteroids
 cd asteroids
 uv run main.py
 
-'''
