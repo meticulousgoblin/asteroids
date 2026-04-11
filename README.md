@@ -13,6 +13,8 @@
 
 ### **Installation Instructions**
 
+```
+
 For Linux Users:
 
 sudo apt update
@@ -30,3 +32,5 @@ sudo apt install pygame
 git clone https://github.com/meticulousgoblin/asteroids
 cd asteroids
 uv run main.py
+
+'''
